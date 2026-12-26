@@ -54,7 +54,7 @@ _${*}$ Equal contribution, ${\dagger}$ Corresponding author_
   <br>
 Youzhi Zhang, Changqing Tang, <span style="color:PaleVioletRed;">Yifan Mao${*}$</span>, Deyang Liu${\dagger}$, Hongbin Zha, Caifeng Shan.
 
-- **IEEE OJID** [[PDF]](https://ieeexplore.ieee.org/abstract/document/11793164) Heterogeneity-Aware Multi-Cue Quality Aggregation for Blind Omnidirectional Image Quality Assessment
+- **IEEE OJID 2026** [[PDF]](https://ieeexplore.ieee.org/abstract/document/11793164) Heterogeneity-Aware Multi-Cue Quality Aggregation for Blind Omnidirectional Image Quality Assessment
 <br>
   Xiangxu Yu, Ke Hu, Zixuan Zhang, Hexuan Liu, Yunping Dai, Puan Wang, Feihong Xu, <span style="color:PaleVioletRed;">Yifan Mao${\dagger}$</span>
 - **IEEE VSIP 2026** Context-Adaptive Cross-Representation Network for Low-Light Light Field Enhancement
