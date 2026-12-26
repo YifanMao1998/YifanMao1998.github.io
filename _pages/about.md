@@ -52,7 +52,7 @@ I am currently a third-year Ph.D. student at Shanghai University, Shanghai, Chin
 _${*}$ Equal contribution, ${\dagger}$ Corresponding author_
 - **IEEE TCSVT 2026** Angular-to-Spatial State Calibration for Blind Light Field Image Quality Assessment
   <br>
-Youzhi Zhang, Changqing Tang, <span style="color:PaleVioletRed;">Yifan Mao</span>, Deyang Liu${\dagger}$, Hongbin Zha, Caifeng Shan.
+Youzhi Zhang, Changqing Tang, <span style="color:PaleVioletRed;">Yifan Mao${*}$</span>, Deyang Liu${\dagger}$, Hongbin Zha, Caifeng Shan.
 
 - **IEEE OJID** [[PDF]](https://ieeexplore.ieee.org/abstract/document/11793164) Heterogeneity-Aware Multi-Cue Quality Aggregation for Blind Omnidirectional Image Quality Assessment
 <br>
