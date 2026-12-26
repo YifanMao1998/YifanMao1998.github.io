@@ -24,6 +24,7 @@ I am currently a third-year Ph.D. student at Shanghai University, Shanghai, Chin
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉 One cooperated paper is accepted by **IEEE TCSVT 2026**. Congrats to Changqing!
 - *2026.11*: &nbsp;🎉 Two papers have been newly selected as <span style="color:red; font-style:italic;">ESI Highly Cited Papers</span>. 
 - *2026.11*: &nbsp;🎉 One paper is accepted by **IEEE OJID 2026**. Congrats to Ke Hu!
 - *2026.11*: &nbsp;🎉 Our paper received the **Best Student Paper Award** at **IEEE VSIP 2026**!
@@ -49,6 +50,10 @@ I am currently a third-year Ph.D. student at Shanghai University, Shanghai, Chin
 
 # 📝 Publications 
 _${*}$ Equal contribution, ${\dagger}$ Corresponding author_
+- **IEEE TCSVT 2026** Angular-to-Spatial State Calibration for Blind Light Field Image Quality Assessment
+  <br>
+Youzhi Zhang, Changqing Tang, <span style="color:PaleVioletRed;">Yifan Mao</span>, Deyang Liu${\dagger}$, Hongbin Zha, Caifeng Shan.
+
 - **IEEE OJID** [[PDF]](https://ieeexplore.ieee.org/abstract/document/11793164) Heterogeneity-Aware Multi-Cue Quality Aggregation for Blind Omnidirectional Image Quality Assessment
 <br>
   Xiangxu Yu, Ke Hu, Zixuan Zhang, Hexuan Liu, Yunping Dai, Puan Wang, Feihong Xu, <span style="color:PaleVioletRed;">Yifan Mao${\dagger}$</span>
