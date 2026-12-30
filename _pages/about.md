@@ -54,7 +54,7 @@ _${*}$ Equal contribution, ${\dagger}$ Corresponding author_
 
 - **IEEE TPAMI 2027** Underwater Light-Field Coding via Spatial-Angular Reconstruction and Probabilistic Color Correction
   <br>
-Deyang Liu, Jimin Wang, Zeyu Xiao, <span style="color:PaleVioletRed;">Yifan Mao${*}$</span>, Hui Yuan, Caifeng Shan, Yuming Fang.
+Deyang Liu, Jimin Wang, Zeyu Xiao, <span style="color:PaleVioletRed;">Yifan Mao</span>, Hui Yuan, Caifeng Shan${*}$, Yuming Fang${*}$.
 
 - **IEEE TCSVT 2027** Angular-to-Spatial State Calibration for Blind Light Field Image Quality Assessment
   <br>
