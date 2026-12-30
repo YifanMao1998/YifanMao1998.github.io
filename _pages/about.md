@@ -24,6 +24,7 @@ I am currently a third-year Ph.D. student at Shanghai University, Shanghai, Chin
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉 One cooperated paper is accepted by **IEEE TPAMI 2027**. Congrats to Jimin!
 - *2026.12*: &nbsp;🎉 One cooperated paper is accepted by **IEEE TCSVT 2027**. Congrats to Changqing!
 - *2026.11*: &nbsp;🎉 Two papers have been newly selected as <span style="color:red; font-style:italic;">ESI Highly Cited Papers</span>. 
 - *2026.11*: &nbsp;🎉 One paper is accepted by **IEEE OJID 2026**. Congrats to Ke Hu!
@@ -50,6 +51,11 @@ I am currently a third-year Ph.D. student at Shanghai University, Shanghai, Chin
 
 # 📝 Publications 
 _${*}$ Equal contribution, ${\dagger}$ Corresponding author_
+
+- **IEEE TPAMI 2027** Underwater Light-Field Coding via Spatial-Angular Reconstruction and Probabilistic Color Correction
+  <br>
+Deyang Liu, Jimin Wang, Zeyu Xiao, <span style="color:PaleVioletRed;">Yifan Mao${*}$</span>, Hui Yuan, Caifeng Shan, Yuming Fang.
+
 - **IEEE TCSVT 2027** Angular-to-Spatial State Calibration for Blind Light Field Image Quality Assessment
   <br>
 Youzhi Zhang, Changqing Tang, <span style="color:PaleVioletRed;">Yifan Mao${*}$</span>, Deyang Liu${\dagger}$, Hongbin Zha, Caifeng Shan.
