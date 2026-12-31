@@ -56,7 +56,7 @@ _${*}$ Equal contribution, ${\dagger}$ Corresponding author_
   <br>
 Deyang Liu, Jimin Wang, Zeyu Xiao, <span style="color:PaleVioletRed;">Yifan Mao</span>, Hui Yuan, Caifeng Shan${\dagger}$, Yuming Fang${\dagger}$.
 
-- **IEEE TCSVT 2027** Angular-to-Spatial State Calibration for Blind Light Field Image Quality Assessment
+- **IEEE TCSVT 2027** [[PDF]](https://ieeexplore.ieee.org/document/11870937) Angular-to-Spatial State Calibration for Blind Light Field Image Quality Assessment
   <br>
 Youzhi Zhang, Changqing Tang, <span style="color:PaleVioletRed;">Yifan Mao${*}$</span>, Deyang Liu${\dagger}$, Hongbin Zha, Caifeng Shan.
 
